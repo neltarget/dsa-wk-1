@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Week1</title>
+  </head>
+  <body>
+    <script>
+      //DSA WEEK1  - ASSIGNMENT
+
+      // 1. Create a function that takes two numbers as arguments and returns their sum.
+      function addition(a, b) {
+        return a + b;
+      }
+
+      console.log("sum:", addition(4, 5));
+
+      // 2. Create a function that takes voltage and current and returns the calculated power.
+      function circuitPower(voltage, current) {
+        return voltage * current;
+      }
+      console.log("circuit power:", circuitPower(5, 240));
+
+      // 3. Create a function that finds the maximum range of a triangle's third edge, where the side lengths are all integers.
+      function nextEdge(side1, side2) {
+        return side1 + side2 - 1;
+      }
+      console.log("nextEdge:", nextEdge(6, 2));
+
+      // 4. Fix the code in the code tab to pass this challenge (only syntax errors). Look at the examples below to get an idea of what the function should do.
+      // buggy code:
+      // function cubes(a) {
+      // 	retunr a ** 3
+      // }
+      function cubes(a) {
+        return a ** 3;
+      }
+      console.log("cube:", cubes(3));
+
+      // 5. Convert Hours into Seconds
+      function howManySeconds(hours) {
+        return hours * 3600;
+      }
+
+      console.log("time in second:", howManySeconds(40));
+    </script>
+  </body>
+</html>

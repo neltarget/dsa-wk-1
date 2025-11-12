@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Week1 Exercise</title>
+  </head>
+  <body>
+    <script>
+      // dsa week1 exercise
+      // 1.
+      // Complete the function to compute the sum of two integers.
+      function solveMeFirst(a, b) {
+        // Write your code here
+        return a + b;
+      }
+
+      console.log("sum of two integers:", solveMeFirst(2, 4)); // 6
+
+      // 2.
+      // Given an array of integers, find the sum of its elements.
+      // For example, if the array  ar = [1,2,3]. 1+2+3 =6, so return 6.
+      function simpleArraySum(ar) {
+        // Write your code here
+        let sum = 0;
+        for (let i = 0; i < ar.length; i++) {
+          sum += ar[i];
+        }
+        return sum;
+      }
+
+      console.log("sum of elements of [2,3,6]:", simpleArraySum([2, 3, 6])); // 11
+    </script>
+  </body>
+</html>
